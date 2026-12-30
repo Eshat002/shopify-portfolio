@@ -260,7 +260,7 @@ h2 {
 .project h3 {
   font-size: 22px;
   letter-spacing: -0.045em;
-  font-weight: 500;
+  font-weight: 600;
   margin: 12px 0 12px;
 }
 
@@ -681,7 +681,7 @@ h2 {
   }
 
   .hero h1 {
-    font-size: clamp(46px, 10.5vw, 58px);
+    font-size: clamp(36px, 10.5vw, 58px);
     margin-top: 32px;
   }
 
@@ -755,7 +755,7 @@ h2 {
   }
 
   .project h3 {
-    font-size: 24px;
+    font-size: 20px;
   }
 
   .intro-line {
